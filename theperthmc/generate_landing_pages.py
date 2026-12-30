@@ -720,7 +720,7 @@ def build_page(page):
       <div class="form-card-light">
         <h3>Check Availability</h3>
         <p class="card-sub">Tell us about your event and we'll confirm availability within 24 hours.</p>
-        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-formspree data-success-id="{page['slug']}-success">
+        <form action="https://formspree.io/f/mzdodayb" method="POST" data-formspree data-success-id="{page['slug']}-success">
           <div class="form-group">
             <label for="{page['slug']}-name">Full Name *</label>
             <input type="text" id="{page['slug']}-name" name="name" placeholder="Jane Smith" required />

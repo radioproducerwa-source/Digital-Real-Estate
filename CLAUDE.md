@@ -166,28 +166,27 @@ Digital-Real-Estate/
 ### Pages
 - 5 core pages: `index.html`, `services.html`, `about.html`, `blog.html`, `contact.html`
 - 20 suburb pages: `armadale`, `balcatta`, `belmont`, `canning-vale`, `cannington`, `claremont`, `cockburn-central`, `cottesloe`, `fremantle`, `joondalup`, `karrinyup`, `malaga`, `mandurah`, `midland`, `morley`, `osborne-park`, `rockingham`, `subiaco`, `thornlie`, `victoria-park`
-- 1 published blog post
-- 27 draft posts in queue (publishing weekly)
+- 1 EV service page: `electric-car-service-perth.html`
+- 51 published blog posts
+- 31 draft posts in queue (~31 weeks of content)
 
 ### Blog automation
 - **Workflow:** `.github/workflows/weekly-mechanic-blog.yml`
 - **Schedule:** Every Monday 9am AWST (01:00 UTC)
 - **Queue file:** `perthmechanic/drafts/queue.json`
-- **Queue remaining:** 27 posts (~27 weeks of content)
+- **Queue remaining:** ~31 posts (top up mid-2027)
 - **Publisher script:** `perthmechanic/publish_next.py`
 
 ### Vercel
+- Project: `perth-mechanic`
 - Root Directory: `perthmechanic`
 - Branch: `claude/create-perthbondclean-folder-QyWUw` (production)
-- Status: check if connected — may still need Vercel project setup
+- Status: Connected ✅
 
 ### Pending owner actions
-- [ ] Connect to Vercel (create project, root dir `perthmechanic/`, add perthmechanic.com domain)
-- [ ] Submit sitemap in GSC → `https://perthmechanic.com/sitemap.xml`
-- [ ] Verify GSC ownership (TXT DNS record via domain registrar)
 - [ ] Build backlinks (local Perth directories)
 - [ ] Add GA4 tracking
-- [ ] Top up blog queue October 2026
+- [ ] Top up blog queue mid-2027
 
 ---
 
@@ -220,7 +219,7 @@ Generate new blog HTML files, add slugs to `queue.json`. Target: top up 3 months
 3. Find/replace the old ID (or `YOUR_FORM_ID`) across all HTML files in the project folder
 - PerthBondClean: `mzdodayb` (shared with Perth Content — OK to separate later)
 - Perth Content: `mzdodayb`
-- Perth MC: `YOUR_FORM_ID` — still needs replacing
+- Perth MC: `mzdodayb` ✅ (fixed December 2026)
 
 ### Branch strategy
 - All three projects deploy from `claude/create-perthbondclean-folder-QyWUw` (production branch)
@@ -232,7 +231,7 @@ Generate new blog HTML files, add slugs to `queue.json`. Target: top up 3 months
 ## Pending / Owner Actions
 
 ### Perth MC
-- [ ] Set up Formspree — replace `YOUR_FORM_ID` in all `theperthmc/` HTML files
+- [x] Formspree fixed — `mzdodayb` live on all pages ✅ (December 2026)
 - [ ] Add `perthmc.com` as custom domain in Vercel
 - [ ] Build backlinks (local Perth directories)
 - [ ] Create social media pages pointing to perthmc.com
@@ -240,13 +239,16 @@ Generate new blog HTML files, add slugs to `queue.json`. Target: top up 3 months
 ### Perth Content
 - [ ] Add GA4 measurement ID — tell Claude: "Add GA4 ID G-XXXXXXXXXX to all perthcontent pages"
 - [ ] Build backlinks (local Perth directories)
-- [ ] Top up blog queue December 2026
+- [ ] Top up blog queue mid-2027 (queue healthy through ~Sep 2027)
 
 ### Perth Mechanic
-- [ ] Replace `YOUR_FORM_ID` in all `perthmechanic/` HTML files with real Formspree ID
-- [ ] Submit sitemap to GSC: `https://perthmechanic.com/sitemap.xml`
+- [x] Formspree `mzdodayb` ✅
+- [x] Vercel connected ✅ — project `perth-mechanic`, root dir `perthmechanic/`
+- [x] GSC connected ✅ — sitemap submitted
+- [x] EV landing page live ✅ — `electric-car-service-perth.html`
 - [ ] Build backlinks (local Perth directories)
-- [ ] Top up blog queue October 2026
+- [ ] Add GA4 tracking
+- [ ] Top up blog queue mid-2027 (queue has ~31 drafts)
 
 ---
 
@@ -255,7 +257,7 @@ Generate new blog HTML files, add slugs to `queue.json`. Target: top up 3 months
 **Domain:** perthmechanic.com
 **Niche:** Car servicing & mechanical repairs, Perth WA
 **Contact email:** info@perthmechanic.com
-**Formspree:** Replace `YOUR_FORM_ID` in all forms
+**Formspree ID:** `mzdodayb` ✅
 
 ### Brand
 - Navy blue: `#1E5FAD` / dark: `#0d1f3c` / light: `#EEF4FF`
@@ -265,13 +267,14 @@ Generate new blog HTML files, add slugs to `queue.json`. Target: top up 3 months
 ### Pages
 - 5 core pages: `index.html`, `services.html`, `about.html`, `blog.html`, `contact.html`
 - 20 suburb pages: fremantle, joondalup, midland, armadale, rockingham, mandurah, canning-vale, cannington, morley, osborne-park, victoria-park, subiaco, cottesloe, claremont, karrinyup, balcatta, malaga, belmont, cockburn-central, thornlie
-- 1 published blog post + 26 drafts in queue
+- 1 EV service page: `electric-car-service-perth.html`
+- 51 published blog posts + 31 drafts in queue
 
 ### Blog automation
 - **Workflow:** `.github/workflows/weekly-mechanic-blog.yml`
 - **Schedule:** Every Monday 9am AWST (01:00 UTC)
 - **Queue file:** `perthmechanic/drafts/queue.json`
-- **Queue remaining:** 26 posts (~26 weeks of content)
+- **Queue remaining:** ~31 posts (top up mid-2027)
 - **Publisher script:** `perthmechanic/publish_next.py`
 - On publish: copies draft from `drafts/` → root, inserts blog card into `blog.html` after `<div class="blog-grid">`, adds URL to `sitemap.xml`, removes from queue
 
@@ -279,9 +282,11 @@ Generate new blog HTML files, add slugs to `queue.json`. Target: top up 3 months
 - Project: `perth-mechanic`
 - Root Directory: `perthmechanic`
 - Branch: `claude/create-perthbondclean-folder-QyWUw` (production)
+- Status: Connected ✅
 
 ### SEO
 - Canonical URLs: `https://perthmechanic.com/`
-- Sitemap: `perthmechanic/sitemap.xml`
+- Sitemap: `perthmechanic/sitemap.xml` — submitted to GSC ✅
 - Robots: `perthmechanic/robots.txt`
 - JSON-LD schemas: LocalBusiness + Place (suburb pages)
+- GSC: 50 clicks / 24k impressions (12 months to Dec 2026) — 2,300% 3-month growth
