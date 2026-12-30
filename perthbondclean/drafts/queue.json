@@ -1,39 +1,67 @@
 {
   "queue": [
     {
+      "slug": "blog-airbnb-cleaning-perth",
+      "title": "Airbnb Cleaning Perth — What Every Host Needs to Know",
+      "tag": "Airbnb",
+      "read_time": 5,
+      "excerpt": "Running an Airbnb in Perth? Here's exactly what a professional short-stay turnover clean covers, how long it takes, and why getting it right means more 5-star reviews and fewer guest complaints."
+    },
+    {
+      "slug": "blog-airbnb-turnover-checklist-perth",
+      "title": "The Ultimate Airbnb Turnover Cleaning Checklist for Perth Hosts",
+      "tag": "Airbnb",
+      "read_time": 5,
+      "excerpt": "A room-by-room Airbnb turnover checklist Perth hosts can use to ensure every clean meets guest expectations — whether you're doing it yourself or briefing a cleaning team."
+    },
+    {
+      "slug": "blog-airbnb-cleaning-perth-suburbs",
+      "title": "Best Suburbs for Airbnb in Perth — and Why Professional Cleaning Matters",
+      "tag": "Airbnb",
+      "read_time": 4,
+      "excerpt": "Fremantle, Cottesloe, Scarborough — Perth's most popular Airbnb suburbs. We look at what makes short-stay cleaning in these areas different and how to maintain a 5-star rating."
+    },
+    {
+      "slug": "blog-bond-cleaning-vs-airbnb-cleaning-perth",
+      "title": "Bond Cleaning vs Airbnb Cleaning in Perth — What's the Difference?",
+      "tag": "Airbnb",
+      "read_time": 4,
+      "excerpt": "Bond cleaning and Airbnb turnover cleaning are two different services. Here's a plain-English breakdown of what each involves, how long they take, and when you need each one in Perth."
+    },
+    {
       "slug": "blog-carpet-professional-vs-diy-cleaning",
-      "title": "Professional vs DIY Carpet Cleaning for Your Bond \u2014 Perth Guide",
+      "title": "Professional vs DIY Carpet Cleaning for Your Bond — Perth Guide",
       "tag": "Carpet",
       "read_time": 5,
       "excerpt": "Can a hired carpet cleaner from Bunnings or a DIY machine pass a Perth bond inspection? The honest comparison of professional vs DIY carpet cleaning, and when your lease may decide for you."
     },
     {
       "slug": "blog-bond-cleaning-osborne-park",
-      "title": "Bond Cleaning Osborne Park Perth \u2014 What Renters Need to Know",
+      "title": "Bond Cleaning Osborne Park Perth — What Renters Need to Know",
       "tag": "Suburbs",
       "read_time": 4,
       "excerpt": "Osborne Park is an inner-northern suburb with a mix of residential apartments and the occasional converted or commercial-adjacent property. Here's what renters need to know about bond cleans in Osborne Park."
     },
     {
       "slug": "blog-bond-cleaning-innaloo",
-      "title": "Bond Cleaning Innaloo Perth \u2014 What Renters Need to Know",
+      "title": "Bond Cleaning Innaloo Perth — What Renters Need to Know",
       "tag": "Suburbs",
       "read_time": 4,
-      "excerpt": "Innaloo is a popular inner-northern suburb with easy access to the northern beaches and Westfield. Bond cleaning here covers a mix of units and family homes \u2014 here's what renters need to know."
+      "excerpt": "Innaloo is a popular inner-northern suburb with easy access to the northern beaches and Westfield. Bond cleaning here covers a mix of units and family homes — here's what renters need to know."
     },
     {
       "slug": "blog-bond-cleaning-spearwood",
-      "title": "Bond Cleaning Spearwood Perth \u2014 What Renters Need to Know",
+      "title": "Bond Cleaning Spearwood Perth — What Renters Need to Know",
       "tag": "Suburbs",
       "read_time": 4,
-      "excerpt": "Spearwood is a southern suburb with a solid stock of family homes close to the coast. Bond cleaning here follows the REIWA standard \u2014 here's what Spearwood renters need to know."
+      "excerpt": "Spearwood is a southern suburb with a solid stock of family homes close to the coast. Bond cleaning here follows the REIWA standard — here's what Spearwood renters need to know."
     },
     {
       "slug": "blog-bond-cleaning-thornlie",
-      "title": "Bond Cleaning Thornlie Perth \u2014 What Renters Need to Know",
+      "title": "Bond Cleaning Thornlie Perth — What Renters Need to Know",
       "tag": "Suburbs",
       "read_time": 4,
-      "excerpt": "Thornlie is a well-established southeastern suburb with a large stock of family homes. Bond cleaning here typically involves multiple rooms, carpet, and garages \u2014 here's what renters need to know."
+      "excerpt": "Thornlie is a well-established southeastern suburb with a large stock of family homes. Bond cleaning here typically involves multiple rooms, carpet, and garages — here's what renters need to know."
     }
   ]
 }
