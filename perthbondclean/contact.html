@@ -235,5 +235,13 @@
 </footer>
 
 <script src="js/main.js"></script>
+
+<!-- Sticky Mobile CTA -->
+<style>@media(max-width:768px){#sticky-mob-cta{display:flex!important;}}</style>
+<div id="sticky-mob-cta" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:9999;background:#1D9E75;padding:14px 20px;align-items:center;justify-content:space-between;box-shadow:0 -2px 16px rgba(0,0,0,0.18);">
+  <a href="contact.html" style="color:#fff;font-weight:700;font-size:1rem;text-decoration:none;flex:1;text-align:center;">Get a Free Quote &rarr;</a>
+  <button onclick="document.getElementById('sticky-mob-cta').remove();try{localStorage.setItem('pbc-cta','1')}catch(e){}" aria-label="Close" style="background:none;border:none;color:rgba(255,255,255,0.75);font-size:1.4rem;line-height:1;cursor:pointer;padding:0 0 0 14px;flex-shrink:0;">&#215;</button>
+</div>
+<script>try{if(localStorage.getItem('pbc-cta')){var e=document.getElementById('sticky-mob-cta');if(e)e.style.display='none';}}catch(e){}</script>
 </body>
 </html>

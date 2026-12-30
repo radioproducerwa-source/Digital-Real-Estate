@@ -70,9 +70,9 @@
       </div>
       <div class="trust-signals">
         <div class="trust-item"><span class="check">&#10022;</span> 500+ events hosted</div>
+        <div class="trust-item"><span class="check">&#10022;</span> Packages from $750</div>
         <div class="trust-item"><span class="check">&#10022;</span> Weddings, corporate &amp; galas</div>
         <div class="trust-item"><span class="check">&#10022;</span> Perth-based, available statewide</div>
-        <div class="trust-item"><span class="check">&#10022;</span> Fully tailored to your event</div>
       </div>
     </div>
     <div class="hero-card">
@@ -122,8 +122,8 @@
     <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Events Hosted</div></div>
     <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Years Experience</div></div>
     <div class="stat"><div class="stat-num">5.0★</div><div class="stat-label">Average Rating</div></div>
+    <div class="stat"><div class="stat-num">From $750</div><div class="stat-label">Event Packages</div></div>
     <div class="stat"><div class="stat-num">24hr</div><div class="stat-label">Response Time</div></div>
-    <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Tailored to You</div></div>
   </div>
 </div>
 
@@ -301,7 +301,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false">How much does a professional MC cost in Perth? <span class="faq-icon">+</span></button>
-        <div class="faq-a">MC pricing in Perth varies based on event type, duration, preparation required, and travel. As a general guide, wedding MC packages typically start from $800–$1,200, while corporate events and gala dinners range from $1,000–$2,500+. Contact us for a personalised quote — we're transparent about pricing and there are no hidden extras.</div>
+        <div class="faq-a">MC pricing in Perth varies based on event type, duration, preparation required, and travel. Packages start from $750 for smaller functions. Wedding MC packages typically range from $750–$1,200, while corporate events and gala dinners range from $1,000–$2,500+. Contact us for a personalised quote — we're transparent about pricing and there are no hidden extras.</div>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false">How far in advance should I book an MC? <span class="faq-icon">+</span></button>
@@ -596,5 +596,13 @@
   }
 }
 </script>
+
+<!-- Sticky Mobile CTA -->
+<style>@media(max-width:768px){#sticky-mob-cta{display:flex!important;}}</style>
+<div id="sticky-mob-cta" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:9999;background:#B8961E;padding:14px 20px;align-items:center;justify-content:space-between;box-shadow:0 -2px 16px rgba(0,0,0,0.18);">
+  <a href="contact.html" style="color:#fff;font-weight:700;font-size:1rem;text-decoration:none;flex:1;text-align:center;">Check Availability &rarr;</a>
+  <button onclick="document.getElementById('sticky-mob-cta').remove();try{localStorage.setItem('mc-cta','1')}catch(e){}" aria-label="Close" style="background:none;border:none;color:rgba(255,255,255,0.75);font-size:1.4rem;line-height:1;cursor:pointer;padding:0 0 0 14px;flex-shrink:0;">&#215;</button>
+</div>
+<script>try{if(localStorage.getItem('mc-cta')){var e=document.getElementById('sticky-mob-cta');if(e)e.style.display='none';}}catch(e){}</script>
 </body>
 </html>
