@@ -1,6 +1,34 @@
 {
   "queue": [
     {
+      "slug": "blog-tesla-service-perth",
+      "title": "Tesla Servicing Perth: What Independent Mechanics Can (and Can't) Do",
+      "tag": "EV",
+      "read_time": 5,
+      "excerpt": "Tesla's service model is different from any other car brand. Here's what Perth Tesla owners need to know about independent servicing, warranty, and when you actually need to go to Tesla."
+    },
+    {
+      "slug": "blog-byd-mg-ev-service-perth",
+      "title": "BYD, MG and Chinese EV Servicing Perth: What to Expect",
+      "tag": "EV",
+      "read_time": 5,
+      "excerpt": "BYD and MG electric vehicles now make up a significant share of new EV sales in Perth. Here's what owners of Chinese-brand EVs need to know about servicing, parts, and warranty in WA."
+    },
+    {
+      "slug": "blog-hybrid-battery-perth",
+      "title": "Hybrid Car Battery Perth: When It Needs Replacing and What It Costs",
+      "tag": "EV",
+      "read_time": 5,
+      "excerpt": "The hybrid battery is the most expensive component in a hybrid vehicle. Perth drivers ask about it constantly. Here's when hybrid batteries fail, the warning signs, and what replacement costs in Perth."
+    },
+    {
+      "slug": "blog-ev-vs-petrol-running-costs-perth",
+      "title": "EV vs Petrol Running Costs Perth: Is Electric Really Cheaper?",
+      "tag": "EV",
+      "read_time": 5,
+      "excerpt": "Electric vehicles promise lower running costs — but is that actually true for Perth drivers? We break down fuel, servicing, insurance, registration and depreciation for the real comparison."
+    },
+    {
       "slug": "blog-mechanic-welshpool",
       "title": "Mechanic in Welshpool: Perth's Industrial East Guide",
       "tag": "Suburbs",
@@ -47,14 +75,14 @@
       "title": "Mechanic in Leederville: Inner North Perth Driver's Guide",
       "tag": "Suburbs",
       "read_time": 4,
-      "excerpt": "Leederville is a vibrant inner-north suburb with a mix of young professionals, established residents, and a strong caf\u00e9 culture. Here's what Leederville drivers need to know about local car servicing."
+      "excerpt": "Leederville is a vibrant inner-north suburb with a mix of young professionals, established residents, and a strong café culture. Here's what Leederville drivers need to know about local car servicing."
     },
     {
       "slug": "blog-tyre-rotation-perth",
       "title": "Tyre Rotation Perth: Why It Matters and How Often to Do It",
       "tag": "Maintenance",
       "read_time": 4,
-      "excerpt": "Tyre rotation is one of the cheapest maintenance tasks Perth drivers skip \u2014 and one of the most worthwhile. Here's why rotation matters, how often to do it, and what it costs."
+      "excerpt": "Tyre rotation is one of the cheapest maintenance tasks Perth drivers skip — and one of the most worthwhile. Here's why rotation matters, how often to do it, and what it costs."
     },
     {
       "slug": "blog-wheel-alignment-perth",
@@ -68,7 +96,7 @@
       "title": "Brake Fluid Flush Perth: What It Is and Why It Matters",
       "tag": "Maintenance",
       "read_time": 4,
-      "excerpt": "Brake fluid is hygroscopic \u2014 it absorbs moisture from the air over time, lowering its boiling point and compromising your braking. Here's when Perth drivers need a brake fluid flush and what it costs."
+      "excerpt": "Brake fluid is hygroscopic — it absorbs moisture from the air over time, lowering its boiling point and compromising your braking. Here's when Perth drivers need a brake fluid flush and what it costs."
     },
     {
       "slug": "blog-cabin-air-filter-perth",
@@ -96,14 +124,14 @@
       "title": "Hybrid Car Servicing Perth: What's Different From a Petrol Service",
       "tag": "Maintenance",
       "read_time": 5,
-      "excerpt": "Hybrid vehicles are becoming common on Perth roads. Their servicing needs differ from pure petrol vehicles in important ways \u2014 here's what Perth hybrid owners need to know."
+      "excerpt": "Hybrid vehicles are becoming common on Perth roads. Their servicing needs differ from pure petrol vehicles in important ways — here's what Perth hybrid owners need to know."
     },
     {
       "slug": "blog-catalytic-converter-perth",
       "title": "Catalytic Converter Perth: Problems, Theft, and Replacement Costs",
       "tag": "Repairs",
       "read_time": 5,
-      "excerpt": "Catalytic converters are a key emissions component \u2014 and a theft target. Here's what Perth drivers need to know about cat converter problems, signs of failure, and what replacement costs."
+      "excerpt": "Catalytic converters are a key emissions component — and a theft target. Here's what Perth drivers need to know about cat converter problems, signs of failure, and what replacement costs."
     },
     {
       "slug": "blog-rust-treatment-perth",
@@ -117,7 +145,7 @@
       "title": "Car Detailing vs Car Wash Perth: What's the Difference?",
       "tag": "Maintenance",
       "read_time": 4,
-      "excerpt": "Perth drivers often confuse a car detail with a car wash. They're not the same thing \u2014 and knowing the difference helps you get the right service at the right time and price."
+      "excerpt": "Perth drivers often confuse a car detail with a car wash. They're not the same thing — and knowing the difference helps you get the right service at the right time and price."
     },
     {
       "slug": "blog-performance-car-servicing-perth",
@@ -131,14 +159,14 @@
       "title": "Winter Car Maintenance Perth: What to Check Before the Cold Hits",
       "tag": "Seasonal",
       "read_time": 4,
-      "excerpt": "Perth winters are mild but wet \u2014 and cold morning starts, wet roads, and reduced visibility create specific risks. Here's a practical winter car checklist for Perth drivers."
+      "excerpt": "Perth winters are mild but wet — and cold morning starts, wet roads, and reduced visibility create specific risks. Here's a practical winter car checklist for Perth drivers."
     },
     {
       "slug": "blog-summer-car-maintenance-perth",
       "title": "Summer Car Maintenance Perth: Protect Your Car From the Heat",
       "tag": "Seasonal",
       "read_time": 4,
-      "excerpt": "Perth's summers are brutal on vehicles \u2014 40\u00b0C+ days, intense UV, and air conditioning running constantly. Here's a summer maintenance checklist to prevent breakdowns and protect your car."
+      "excerpt": "Perth's summers are brutal on vehicles — 40°C+ days, intense UV, and air conditioning running constantly. Here's a summer maintenance checklist to prevent breakdowns and protect your car."
     },
     {
       "slug": "blog-driving-tips-extend-car-life",
@@ -159,21 +187,21 @@
       "title": "Roadside Assistance Perth: What's Covered and Which Plan to Choose",
       "tag": "Maintenance",
       "read_time": 4,
-      "excerpt": "Breaking down in Perth \u2014 especially in summer or on a remote stretch of highway \u2014 can be dangerous. Here's what roadside assistance plans cover, what they cost, and which is worth it for Perth drivers."
+      "excerpt": "Breaking down in Perth — especially in summer or on a remote stretch of highway — can be dangerous. Here's what roadside assistance plans cover, what they cost, and which is worth it for Perth drivers."
     },
     {
       "slug": "blog-second-hand-car-checklist-perth",
       "title": "Second-Hand Car Checklist Perth: What to Check Before You Buy",
       "tag": "Buying",
       "read_time": 5,
-      "excerpt": "Buying a used car in Perth? This mechanic's checklist covers everything to inspect before you sign \u2014 from the test drive to the REVS check. Don't buy without reading this first."
+      "excerpt": "Buying a used car in Perth? This mechanic's checklist covers everything to inspect before you sign — from the test drive to the REVS check. Don't buy without reading this first."
     },
     {
       "slug": "blog-exhaust-system-repairs-perth",
       "title": "Exhaust System Repairs Perth: Signs, Causes, and What It Costs",
       "tag": "Repairs",
       "read_time": 4,
-      "excerpt": "A failing exhaust isn't just noisy \u2014 it can be a safety hazard and a legal issue. Here's how to recognise exhaust problems, what causes them, and what repairs cost in Perth."
+      "excerpt": "A failing exhaust isn't just noisy — it can be a safety hazard and a legal issue. Here's how to recognise exhaust problems, what causes them, and what repairs cost in Perth."
     },
     {
       "slug": "blog-clutch-replacement-perth",
