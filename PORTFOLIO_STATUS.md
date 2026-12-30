@@ -1,6 +1,6 @@
 # VonKlitzing Media — Digital Real Estate Portfolio Status
 
-> Last updated: July 2026 (all four queues topped up with 30 new posts each)
+> Last updated: December 2026 — Perth Mechanic GSC update (50 clicks, 24k impressions, 2,300% 3-month growth)
 > Update this file whenever a site launches, goes live on Vercel, or hits a milestone.
 
 ---
@@ -107,22 +107,28 @@
 | **Folder** | `perthmechanic/` |
 | **Status** | Live — launched May 2026 |
 | **Vercel** | Connected ✅ — project `perth-mechanic`, root dir `perthmechanic/` |
-| **GSC** | Connected ✅ — sitemap submitted ✅ |
+| **GSC** | Connected ✅ — 50 clicks, 24k impressions (12 months to Dec 2026) |
 | **Sitemap** | `perthmechanic/sitemap.xml` — submitted to GSC ✅ |
 | **Directories** | Not yet listed ❌ |
 | **Automation** | Weekly blog active — every Monday 9am AWST ✅ |
-| **Blog queue** | ~52 drafts remaining (~mid-2027 before top-up needed) |
+| **Blog queue** | ~32 drafts remaining (~mid-2027 before top-up needed) |
 | **Suburb pages** | 20 live |
-| **Live blog posts** | 1 published |
+| **Live blog posts** | 20+ published |
 | **Formspree** | `mzdodayb` ✅ |
 | **GA4** | Not yet added ⬜ |
+
+**GSC highlights (Dec 2026):**
+- 3-month growth: +2,300% clicks (48), +1,078% impressions (21.9k)
+- Star post: "How to Read Your Car's Service Logbook" — 22 clicks, ranking ~pos 10
+- "mechanic cottesloe" — 186 impressions at pos 10.8 (suburb page working)
+- **Big opportunity:** "ev car service" (650 imp, pos 23) + "electric car service" (586 imp, pos 21.7) — EV content page could push these to page 1
 
 **Revenue status:** Not yet monetised — building traffic first. Target: 200+ clicks/month before approaching buyers.
 
 **Next actions:**
+- Create a dedicated **EV/electric car servicing Perth** page — 1,200+ impressions already at pos 22, easy win
 - List on 10+ local directories (Yellow Pages, True Local, Hotfrog, Yelp AU, Localsearch)
 - Add GA4 tracking → get Measurement ID, then tell Claude: *"Add GA4 ID G-XXXXXXXXXX to all perthmechanic pages"*
-- Monitor GSC weekly — first meaningful rankings expected 8–12 weeks post-launch
 - Top up blog queue mid-2027 → *"generate 30 more mechanic blog drafts and add to queue.json"*
 
 ---
