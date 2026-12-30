@@ -39,6 +39,10 @@
     }
   }
   </script>
+
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does a car service cost in Karrinyup?", "acceptedAnswer": {"@type": "Answer", "text": "A minor service in Karrinyup typically costs $150–$280. A major service runs $300–$600+ depending on your vehicle make and model. Our Karrinyup mechanics provide upfront pricing before any work begins — no surprise charges."}}, {"@type": "Question", "name": "Can I get a logbook service in Karrinyup without going to a dealership?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — under Australian consumer law, any qualified mechanic can perform your logbook service without voiding your new car warranty. Our Karrinyup mechanics use manufacturer-specified parts and fluids and stamp your logbook correctly, at prices well below dealership rates."}}, {"@type": "Question", "name": "How quickly can I get a mechanic in Karrinyup?", "acceptedAnswer": {"@type": "Answer", "text": "For routine services, appointments in Karrinyup are typically available within 24–48 hours. For urgent repairs, same-day availability is often possible — submit a quote request and we'll find the fastest available option."}}, {"@type": "Question", "name": "Do you service all car makes and models in Karrinyup?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — our Karrinyup mechanics service all makes and models including Japanese, Korean, European, and American vehicles. This covers Toyota, Mazda, Hyundai, Kia, Honda, Subaru, VW, BMW, Mercedes, Ford, Holden, and more."}}, {"@type": "Question", "name": "Is there a mobile mechanic available in Karrinyup?", "acceptedAnswer": {"@type": "Answer", "text": "For select services including battery replacement, diagnostics, and minor repairs, mobile mechanic options may be available in Karrinyup. Mention this in your quote request and we'll check availability for your location."}}]}
+  </script>
 </head>
 <body>
 
@@ -313,5 +317,13 @@
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://perthmechanic.com/"}, {"@type": "ListItem", "position": 2, "name": "Areas", "item": "https://perthmechanic.com/"}, {"@type": "ListItem", "position": 3, "name": "Karrinyup"}]}
 </script>
 
+
+<!-- Sticky Mobile CTA -->
+<style>@media(max-width:768px){#sticky-mob-cta{display:flex!important;}}</style>
+<div id="sticky-mob-cta" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:9999;background:#1E5FAD;padding:14px 20px;align-items:center;justify-content:space-between;box-shadow:0 -2px 16px rgba(0,0,0,0.18);">
+  <a href="contact.html" style="color:#fff;font-weight:700;font-size:1rem;text-decoration:none;flex:1;text-align:center;">Get a Free Quote &rarr;</a>
+  <button onclick="document.getElementById('sticky-mob-cta').remove();try{localStorage.setItem('pm-cta','1')}catch(e){}" aria-label="Close" style="background:none;border:none;color:rgba(255,255,255,0.75);font-size:1.4rem;line-height:1;cursor:pointer;padding:0 0 0 14px;flex-shrink:0;">&#215;</button>
+</div>
+<script>try{if(localStorage.getItem('pm-cta')){var e=document.getElementById('sticky-mob-cta');if(e)e.style.display='none';}}catch(e){}</script>
 </body>
 </html>

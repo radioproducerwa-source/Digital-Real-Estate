@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found | Perth Mechanic</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">Perth<span>Mechanic</span></a>
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+    </nav>
+    <div class="header-right">
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    </div>
+  </div>
+</header>
+
+<section style="min-height:70vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 20px;">
+  <div>
+    <div style="font-size:5rem;font-weight:800;color:var(--blue);line-height:1;margin-bottom:16px;">404</div>
+    <h1 style="font-size:1.8rem;font-weight:700;margin-bottom:12px;">Page Not Found</h1>
+    <p style="color:var(--muted);max-width:440px;margin:0 auto 32px;line-height:1.7;">The page you're looking for has moved or doesn't exist. Here are some helpful links:</p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:40px;">
+      <a href="index.html" class="btn btn-primary">Home</a>
+      <a href="services.html" class="btn btn-outline">Our Services</a>
+      <a href="contact.html" class="btn btn-outline">Get a Quote</a>
+      <a href="blog.html" class="btn btn-outline">Blog</a>
+    </div>
+    <p style="font-size:0.9rem;color:var(--muted);">Need a mechanic? <a href="contact.html" style="color:var(--blue);font-weight:600;">Get a free quote</a> and we'll respond within 30 minutes.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">Perth<span>Mechanic</span></a>
+      <p>Qualified mechanics across all Perth suburbs.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Get a Quote</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p><a href="mailto:info@perthmechanic.com">info@perthmechanic.com</a></p>
+      <p>Mon–Sat 7am–7pm AWST</p>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container"><p>&copy; 2026 Perth Mechanic. All rights reserved.</p></div></div>
+</footer>
+
+<!-- Sticky Mobile CTA -->
+<style>@media(max-width:768px){#sticky-mob-cta{display:flex!important;}}</style>
+<div id="sticky-mob-cta" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:9999;background:#1E5FAD;padding:14px 20px;align-items:center;justify-content:space-between;box-shadow:0 -2px 16px rgba(0,0,0,0.18);">
+  <a href="contact.html" style="color:#fff;font-weight:700;font-size:1rem;text-decoration:none;flex:1;text-align:center;">Get a Free Quote &rarr;</a>
+  <button onclick="document.getElementById('sticky-mob-cta').remove();try{localStorage.setItem('pm-cta','1')}catch(e){}" aria-label="Close" style="background:none;border:none;color:rgba(255,255,255,0.75);font-size:1.4rem;line-height:1;cursor:pointer;padding:0 0 0 14px;flex-shrink:0;">&#215;</button>
+</div>
+<script>try{if(localStorage.getItem('pm-cta')){var e=document.getElementById('sticky-mob-cta');if(e)e.style.display='none';}}catch(e){}</script>
+</body>
+</html>
